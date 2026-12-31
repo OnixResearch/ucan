@@ -1,5 +1,7 @@
 #![no_std]
+#![forbid(unsafe_code)]
 #![allow(clippy::cargo_common_metadata)]
+#![allow(clippy::multiple_crate_versions)]
 
 extern crate alloc;
 
@@ -7,6 +9,7 @@ pub mod holder_invocation;
 #[cfg(feature = "peer-auth")]
 pub mod peer_auth;
 pub mod profile;
+pub mod signature;
 pub mod token;
 #[cfg(feature = "verification-cache")]
 pub mod verification_cache;
